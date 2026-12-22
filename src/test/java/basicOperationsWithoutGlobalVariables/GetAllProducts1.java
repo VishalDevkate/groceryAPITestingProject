@@ -1,4 +1,4 @@
-package basicOperations;
+package basicOperationsWithoutGlobalVariables;
 
 import org.testng.annotations.Test;
 

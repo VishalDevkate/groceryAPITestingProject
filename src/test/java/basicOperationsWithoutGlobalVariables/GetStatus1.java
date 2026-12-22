@@ -1,5 +1,5 @@
 //https://github.com/vdespa/Postman-Complete-Guide-API-Testing/blob/main/simple-grocery-store-api.md
-package basicOperations;
+package basicOperationsWithoutGlobalVariables;
 
 import org.hamcrest.Matchers;
 import org.testng.annotations.Test;

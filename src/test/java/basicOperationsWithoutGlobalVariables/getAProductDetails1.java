@@ -1,4 +1,4 @@
-package basicOperations;
+package basicOperationsWithoutGlobalVariables;
 
 import java.io.FileInputStream;
 import java.io.IOException;

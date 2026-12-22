@@ -22,8 +22,8 @@ public class CcreateAccessToken {
 		double r = Math.random();
 		String jbody = RestAssured.given().relaxedHTTPSValidation().log().all()
 		                     .body("{\r\n"
-		                     		+ "   \"clientName\": \"Srinivas Narayan\",\r\n"
-		                     		+ "   \"clientEmail\": \"vv"+r+"ABC@example.com\"\r\n"
+		                     		+ "   \"clientName\": \"ABC XYZ\",\r\n"
+		                     		+ "   \"clientEmail\": \"ABC"+r+"XYZ@example.com\"\r\n"
 		                     		+ "}")
 		                     .contentType(ContentType.JSON)
 		                     .when().post("/api-clients")

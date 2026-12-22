@@ -8,11 +8,6 @@
           <include name="createorder"/>
         </methods>
       </class> <!-- groceryAPI.CreateOrder -->
-      <class name="groceryAPI.GetStatus2">
-        <methods>
-          <include name="getStatus_verifyResponseBodyElement"/>
-        </methods>
-      </class> <!-- groceryAPI.GetStatus2 -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

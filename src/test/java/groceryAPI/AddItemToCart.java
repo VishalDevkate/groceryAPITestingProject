@@ -12,7 +12,7 @@ import io.restassured.path.json.JsonPath;
 
 public class AddItemToCart {
 	
-	@Test(dependsOnGroups = "cart")
+	@Test//(dependsOnGroups = "cart")
 	public void addItemToCart() throws Throwable, Throwable {
 				
 		Properties prop=new Properties();

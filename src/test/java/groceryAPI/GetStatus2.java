@@ -32,8 +32,9 @@ public class GetStatus2 {
 		SoftAssert st = new SoftAssert();
 		Properties prop=new Properties();
 		prop.load(new FileInputStream("src\\test\\java\\util\\Global.properties"));
-		
+		System.out.println("BASR URL from Properties file: "+prop.getProperty("base_url"));
 		RestAssured.baseURI=prop.getProperty("base_url");
+		//RestAssured.baseURI="https://simple-grocery-store-api.click";
 		String jsonResponse = RestAssured.given().log().all()
 					.when().get("/status")
 					.then().statusCode(200)

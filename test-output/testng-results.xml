@@ -1,17 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-22T13:51:31 IST" name="Default suite" finished-at="2026-12-22T13:51:32 IST" duration-ms="1098">
+  <suite started-at="2026-12-23T00:19:28 IST" name="Suite" finished-at="2026-12-23T00:19:31 IST" duration-ms="3355">
     <groups>
     </groups>
-    <test started-at="2026-12-22T13:51:31 IST" name="Default test" finished-at="2026-12-22T13:51:32 IST" duration-ms="1098">
-      <class name="googleMapsDummy.AddPlace">
-        <test-method signature="addplace()[pri:0, instance:googleMapsDummy.AddPlace@74fe5c40]" started-at="2026-12-22T13:51:31 IST" name="addplace" finished-at="2026-12-22T13:51:32 IST" duration-ms="1070" status="PASS">
+    <test started-at="2026-12-23T00:19:28 IST" name="Test" finished-at="2026-12-23T00:19:31 IST" duration-ms="3355">
+      <class name="googleMapsDummy.DeletePlace">
+        <test-method signature="deletePlace()[pri:0, instance:googleMapsDummy.DeletePlace@16d04d3d]" started-at="2026-12-23T00:19:31 IST" name="deletePlace" finished-at="2026-12-23T00:19:31 IST" duration-ms="379" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- addplace -->
-      </class> <!-- googleMapsDummy.AddPlace -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+        </test-method> <!-- deletePlace -->
+      </class> <!-- googleMapsDummy.DeletePlace -->
+      <class name="googleMapsDummy.GetPlace">
+        <test-method signature="getPlace()[pri:0, instance:googleMapsDummy.GetPlace@564fabc8]" started-at="2026-12-23T00:19:31 IST" name="getPlace" finished-at="2026-12-23T00:19:31 IST" duration-ms="324" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getPlace -->
+      </class> <!-- googleMapsDummy.GetPlace -->
+      <class name="googleMapsDummy.AddPlace1">
+        <test-method signature="addPlace1()[pri:0, instance:googleMapsDummy.AddPlace1@399f45b1]" started-at="2026-12-23T00:19:28 IST" name="addPlace1" finished-at="2026-12-23T00:19:30 IST" duration-ms="2202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addPlace1 -->
+      </class> <!-- googleMapsDummy.AddPlace1 -->
+      <class name="googleMapsDummy.UpdatePlace">
+        <test-method signature="updatePlace()[pri:0, instance:googleMapsDummy.UpdatePlace@36bc55de]" started-at="2026-12-23T00:19:30 IST" name="updatePlace" finished-at="2026-12-23T00:19:31 IST" duration-ms="410" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updatePlace -->
+      </class> <!-- googleMapsDummy.UpdatePlace -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
 </testng-results>
