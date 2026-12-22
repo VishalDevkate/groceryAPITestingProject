@@ -3,29 +3,31 @@ package groceryAPI;
 
 import org.hamcrest.Matchers;
 import org.testng.annotations.Test;
+import org.testng.asserts.SoftAssert;
 
 import io.restassured.RestAssured;
 import io.restassured.path.json.JsonPath;
 
 public class GetStatus {
-	
+/*	
 	@Test
 	public void getStatus() {
-		// built class <---RestAssured
+		// builtin class <---RestAssured
 		//given() <---RestAssured , Queryparameter, contentType, Headers
-		//when()<----http request, Resource
+		//when()<----http request, Resource, path parameter
 		//then() <---- expect values
 		
 		RestAssured.baseURI="https://simple-grocery-store-api.click";
 		RestAssured.given().log().all()
 		                     .when().get("/status")
 		                     .then().log().all().statusCode(201)
-		                     .body("status", Matchers.equalTo("UP"));
+		                     .body("status", Matchers.equalTo("UP"));  //Matchers is class from hamcrest, you can do validations without JSON parsing.
 		
 	}
-	
+*/	
 	@Test
-	public void getStatus_checkBody() {
+	public void getStatus_verifyResponseBodyElement() {
+		SoftAssert st = new SoftAssert();
 		RestAssured.baseURI="https://simple-grocery-store-api.click";
 		String jsonResponse = RestAssured.given().log().all()
 					.when().get("/status")
@@ -36,7 +38,10 @@ public class GetStatus {
 		
 		JsonPath js = new JsonPath(jsonResponse);
 		System.out.println("JsonPath"+js);
+		System.out.println(js.getString("status"));
+		st.assertEquals(js.getString("status"), "Up");
 		
+		st.assertAll();
 	}
 	
 	

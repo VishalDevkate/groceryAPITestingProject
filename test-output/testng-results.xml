@@ -1,29 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-21T23:46:25 IST" name="Default suite" finished-at="2026-12-21T23:46:27 IST" duration-ms="1975">
+  <suite started-at="2026-12-22T09:30:53 IST" name="Default suite" finished-at="2026-12-22T09:30:55 IST" duration-ms="2248">
     <groups>
     </groups>
-    <test started-at="2026-12-21T23:46:25 IST" name="Default test" finished-at="2026-12-21T23:46:27 IST" duration-ms="1975">
+    <test started-at="2026-12-22T09:30:53 IST" name="Default test" finished-at="2026-12-22T09:30:55 IST" duration-ms="2248">
       <class name="groceryAPI.GetStatus">
-        <test-method signature="getStatus()[pri:0, instance:groceryAPI.GetStatus@3febb011]" started-at="2026-12-21T23:46:25 IST" name="getStatus" finished-at="2026-12-21T23:46:26 IST" duration-ms="1489" status="FAIL">
+        <test-method signature="getStatus_verifyResponseBodyElement()[pri:0, instance:groceryAPI.GetStatus@74fe5c40]" started-at="2026-12-22T09:30:53 IST" name="getStatus_verifyResponseBodyElement" finished-at="2026-12-22T09:30:55 IST" duration-ms="2220" status="FAIL">
           <exception class="java.lang.AssertionError">
             <message>
-              <![CDATA[1 expectation failed.
-Expected status code <201> but was <200>.
-]]>
+              <![CDATA[The following asserts failed:
+expected [Up] but found [UP]]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: 1 expectation failed.
-Expected status code <201> but was <200>.
-
-at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.java:623)
-at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.java:978)
-at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.java:225)
-at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.java:230)
-at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:101)
-at groceryAPI.GetStatus.getStatus(GetStatus.java:22)
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+expected [Up] but found [UP]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at groceryAPI.GetStatus.getStatus_verifyResponseBodyElement(GetStatus.java:44)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -55,11 +50,7 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- getStatus -->
-        <test-method signature="getStatus_checkBody()[pri:0, instance:groceryAPI.GetStatus@3febb011]" started-at="2026-12-21T23:46:26 IST" name="getStatus_checkBody" finished-at="2026-12-21T23:46:27 IST" duration-ms="452" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- getStatus_checkBody -->
+        </test-method> <!-- getStatus_verifyResponseBodyElement -->
       </class> <!-- groceryAPI.GetStatus -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->

@@ -5,7 +5,7 @@
     <classes>
       <class name="groceryAPI.GetStatus">
         <methods>
-          <include name="getStatus"/>
+          <include name="getStatus_verifyResponseBodyElement"/>
         </methods>
       </class> <!-- groceryAPI.GetStatus -->
     </classes>
