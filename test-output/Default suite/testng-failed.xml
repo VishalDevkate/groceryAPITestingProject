@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="groceryAPI.GetStatus">
+      <class name="groceryAPI.CreateOrder">
         <methods>
-          <include name="getStatus_verifyResponseBodyElement"/>
+          <include name="createorder"/>
         </methods>
-      </class> <!-- groceryAPI.GetStatus -->
+      </class> <!-- groceryAPI.CreateOrder -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

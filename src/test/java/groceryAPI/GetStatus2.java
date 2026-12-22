@@ -1,20 +1,22 @@
 //https://github.com/vdespa/Postman-Complete-Guide-API-Testing/blob/main/simple-grocery-store-api.md
 package groceryAPI;
 
-import org.hamcrest.Matchers;
+import java.io.FileInputStream;
+import java.util.Properties;
+
 import org.testng.annotations.Test;
 import org.testng.asserts.SoftAssert;
 
 import io.restassured.RestAssured;
 import io.restassured.path.json.JsonPath;
 
-public class GetStatus {
+public class GetStatus2 {
 /*	
 	@Test
 	public void getStatus() {
 		// builtin class <---RestAssured
-		//given() <---RestAssured , Queryparameter, contentType, Headers
-		//when()<----http request, Resource, path parameter
+		//given() <---RestAssured , Queryparameter, contentType, Headers, body
+		//when()<----http request type(get, post etc.), Resource, path parameter
 		//then() <---- expect values
 		
 		RestAssured.baseURI="https://simple-grocery-store-api.click";
@@ -26,9 +28,12 @@ public class GetStatus {
 	}
 */	
 	@Test
-	public void getStatus_verifyResponseBodyElement() {
+	public void getStatus_verifyResponseBodyElement() throws Throwable, Throwable {
 		SoftAssert st = new SoftAssert();
-		RestAssured.baseURI="https://simple-grocery-store-api.click";
+		Properties prop=new Properties();
+		prop.load(new FileInputStream("src\\test\\java\\util\\Global.properties"));
+		
+		RestAssured.baseURI=prop.getProperty("base_url");
 		String jsonResponse = RestAssured.given().log().all()
 					.when().get("/status")
 					.then().statusCode(200)
@@ -37,9 +42,9 @@ public class GetStatus {
 		System.out.println(jsonResponse);
 		
 		JsonPath js = new JsonPath(jsonResponse);
-		System.out.println("JsonPath"+js);
+		System.out.println("JsonPath"+js);	
 		System.out.println(js.getString("status"));
-		st.assertEquals(js.getString("status"), "Up");
+		st.assertEquals(js.getString("status"), "UP");
 		
 		st.assertAll();
 	}
