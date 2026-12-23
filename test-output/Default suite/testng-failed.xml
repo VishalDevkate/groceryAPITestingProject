@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="googleMapsDummy.GetPlace">
+      <class name="googleMapsDummy.AddPlace_withStaticMethodPayload">
         <methods>
-          <include name="getPlace"/>
+          <include name="addPlace1"/>
         </methods>
-      </class> <!-- googleMapsDummy.GetPlace -->
+      </class> <!-- googleMapsDummy.AddPlace_withStaticMethodPayload -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
