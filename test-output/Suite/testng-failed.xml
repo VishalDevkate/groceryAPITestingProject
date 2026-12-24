@@ -3,11 +3,21 @@
 <suite name="Failed suite [Suite]">
   <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="groceryAPI.CreateOrder">
+      <class name="googleMapsDummy.GetPlace2">
         <methods>
-          <include name="createorder"/>
+          <include name="getPlace"/>
         </methods>
-      </class> <!-- groceryAPI.CreateOrder -->
+      </class> <!-- googleMapsDummy.GetPlace2 -->
+      <class name="googleMapsDummy.DeletePlace2">
+        <methods>
+          <include name="deleteplace"/>
+        </methods>
+      </class> <!-- googleMapsDummy.DeletePlace2 -->
+      <class name="googleMapsDummy.UpdatePlace2">
+        <methods>
+          <include name="updatePlace"/>
+        </methods>
+      </class> <!-- googleMapsDummy.UpdatePlace2 -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->
