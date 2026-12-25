@@ -1,0 +1,18 @@
+# Test logs and reports
+logFiles/*
+test-output/*
+
+# Except the .gitkeep file
+!logFiles/.gitkeep
+!test-output/.gitkeep
+
+# Maven build output
+target/
+
+# Eclipse IDE & virtual classpath files
+.classpath
+.project
+.settings/
+
+#oAuth properties
+oAuth.properties".allure/" 

@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="googleMapSpecBuilder.AddPlaceWithSpecBuilder">
+      <class name="someOtherAPIs.OauthExample_withSecretsInPropertiesFile">
         <methods>
-          <include name="addplace"/>
+          <include name="oAuth"/>
         </methods>
-      </class> <!-- googleMapSpecBuilder.AddPlaceWithSpecBuilder -->
+      </class> <!-- someOtherAPIs.OauthExample_withSecretsInPropertiesFile -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

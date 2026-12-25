@@ -1,0 +1,46 @@
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/maps/api/place/add/json?key=qaclick123
+Proxy:			<none>
+Request params:	<none>
+Query params:	key=qaclick123
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "location": {
+        "lat": -24.555,
+        "lng": 34.8356
+    },
+    "accuracy": 100,
+    "name": "ABC Limited",
+    "phone_number": "+080- 888888888",
+    "address": "200, hinjewadi, pune",
+    "types": [
+        "itservices",
+        "consultancy"
+    ],
+    "website": "www.ABC.com",
+    "language": "English"
+}
+HTTP/1.1 200 OK
+access-control-allow-headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With
+access-control-allow-methods: POST
+access-control-allow-origin: *
+access-control-max-age: 3600
+content-length: 194
+content-type: application/json;charset=UTF-8
+date: Thu, 24 Dec 2026 07:12:48 GMT
+server: Apache/2.4.52 (Ubuntu)
+strict-transport-security: max-age=604800; includeSubDomains
+
+{
+    "status": "OK",
+    "place_id": "f6d5ea86b1fbb1934d3c4cec12062d37",
+    "scope": "APP",
+    "reference": "b26b43d846dfc4877e84d8a9cc12aea8b26b43d846dfc4877e84d8a9cc12aea8",
+    "id": "b26b43d846dfc4877e84d8a9cc12aea8"
+}

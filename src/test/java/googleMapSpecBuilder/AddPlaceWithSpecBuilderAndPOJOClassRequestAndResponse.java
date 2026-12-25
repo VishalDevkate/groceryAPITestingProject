@@ -1,12 +1,12 @@
 package googleMapSpecBuilder;
 
-import java.io.File;
 import java.util.ArrayList;
 import java.util.List;
 
 import org.testng.annotations.Test;
 import org.testng.asserts.SoftAssert;
 
+import io.qameta.allure.restassured.AllureRestAssured;
 import io.restassured.RestAssured;
 import io.restassured.response.Response;
 import io.restassured.specification.RequestSpecification;
@@ -38,6 +38,7 @@ public class AddPlaceWithSpecBuilderAndPOJOClassRequestAndResponse extends SpecB
 		SoftAssert st = new SoftAssert();
 		
 		RequestSpecification givenbody = RestAssured.given().log().all()
+				.filter(new AllureRestAssured())
 		                     .spec(reqspec)
 		                     .body(preq);
 		Response whenbody = givenbody.when().post("/maps/api/place/add/json");

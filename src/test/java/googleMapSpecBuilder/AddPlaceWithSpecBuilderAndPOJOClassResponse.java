@@ -5,6 +5,7 @@ import java.io.File;
 import org.testng.annotations.Test;
 import org.testng.asserts.SoftAssert;
 
+import io.qameta.allure.restassured.AllureRestAssured;
 import io.restassured.RestAssured;
 import io.restassured.response.Response;
 import io.restassured.specification.RequestSpecification;
@@ -16,6 +17,7 @@ public class AddPlaceWithSpecBuilderAndPOJOClassResponse extends SpecBuilder_wit
 		specBuilder();
 		SoftAssert st = new SoftAssert();
 		RequestSpecification givenbody = RestAssured.given().log().all()
+				.filter(new AllureRestAssured())
 		                     .spec(reqspec)
 		                     .body(new File("src\\test\\java\\payLoads\\AddPlacePayload.json"));
 		Response whenbody = givenbody.when().post("/maps/api/place/add/json");
