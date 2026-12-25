@@ -1,0 +1,31 @@
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/maps/api/place/add/json?key=qaclick123
+Proxy:			<none>
+Request params:	<none>
+Query params:	key=qaclick123
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+src\test\java\payLoads\AddPlacePayload.json
+HTTP/1.1 200 OK
+access-control-allow-headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With
+access-control-allow-methods: POST
+access-control-allow-origin: *
+access-control-max-age: 3600
+content-length: 194
+content-type: application/json;charset=UTF-8
+date: Fri, 25 Dec 2026 02:18:01 GMT
+server: Apache/2.4.52 (Ubuntu)
+strict-transport-security: max-age=604800; includeSubDomains
+
+{
+    "status": "OK",
+    "place_id": "ab5ba3b96e93025c2f86c8fc90e9f5ff",
+    "scope": "APP",
+    "reference": "4eaeaf753b4dfe578109c6191eac66724eaeaf753b4dfe578109c6191eac6672",
+    "id": "4eaeaf753b4dfe578109c6191eac6672"
+}

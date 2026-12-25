@@ -1,12 +1,13 @@
 # Test logs and reports
 logFiles/*
 test-output/*
+.allure/
 
-# Except the .gitkeep file
+# Except the .gitkeep files
 !logFiles/.gitkeep
 !test-output/.gitkeep
 
-# Maven build output
+# Maven build output (managed automatically by Maven)
 target/
 
 # Eclipse IDE & virtual classpath files
@@ -14,5 +15,5 @@ target/
 .project
 .settings/
 
-#oAuth properties
-oAuth.properties".allure/" 
+# oAuth properties
+oAuth.properties
